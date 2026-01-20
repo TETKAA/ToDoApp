@@ -1,13 +1,130 @@
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background-color: #212121;
+  color: #bdbdbd;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.actions__wrapper {
+  max-width: 1440px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0px auto;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input__container {
+  background-color: #000000;
+  border-radius: 6px;
+  border-width: 1px;
+  width: 1000px;
+  display: flex;
+  margin-top: 50px;
+}
+
+.input {
+  color: #ffffffb2;
+  padding: 26px 20px 26px 20px;
+  background-color: transparent;
+  text-align: center;
+
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 28.8px;
+  letter-spacing: 0%;
+  width: 100%;
+  border: solid;
+  border-radius: 6px;
+}
+
+.button__submit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 40px;
+  background-color: #42b76a;
+  border: none;
+  border-radius: 6px;
+}
+
+.button__submit:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.button__submit:active {
+  position: relative;
+  top: 1px;
+  rotate: 25deg;
+  transform: translate(-50px);
+}
+
+.button__delete {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 40px;
+  background-color: #da3039;
+  border: none;
+  border-radius: 6px;
+}
+
+.button__delete:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.button__delete:active {
+  position: relative;
+  top: 1px;
+}
+
+.buttons__container {
+  display: flex;
+  gap: 20px;
+}
+
+.main__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  width: 1000px;
+  background-color: #0e0e0e94;
+  padding: 10px;
+  border: solid 1px;
+  border-radius: 6px;
+  font-size: 20px;
+}
+
+.task__done {
+  background-color: #00ff5a4a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  width: 1000px;
+
+  padding: 10px;
+  border: solid 1px;
+  border-radius: 6px;
+  font-size: 20px;
+}
+
+.search {
+  width: 310px;
+  display: flex;
+  margin: 0 60%;
+  height: 60px;
 }
